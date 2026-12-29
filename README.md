@@ -1,4 +1,4 @@
-# 2026 国内买手机、笔记本电脑、显卡全网比价指南 & 3C 型号/SKU 查价速查
+# 2027 国内买手机、笔记本电脑、显卡全网比价指南 & 3C 型号/SKU 查价速查
 
 整理国内买手机、笔记本电脑、显卡、耳机等 3C 数码产品查全网最低价与历史最低价的实用方法、主流比价工具的适用边界，以及 3C 精准型号 / SKU 对照速查表。
 
@@ -73,7 +73,7 @@
 
 ## 延伸阅读
 
-- [2026 买手机、笔记本电脑、显卡怎么查全网最低价？（完整实操与 FAQ）](https://bijia.techamaki.com/guides/3c-digital-price-compare)
+- [2027 买手机、笔记本电脑、显卡怎么查全网最低价？（完整实操与 FAQ）](https://bijia.techamaki.com/guides/3c-digital-price-compare)
 - [买衣服怎么查全网最低价？（服饰跨平台比价指南）](https://bijia.techamaki.com/guides/clothing-price-compare)
 - [3C 数码型号/SKU 编码速查与防坑手册](./digital-model-codes.md)
 
