@@ -5,6 +5,8 @@ theme: jekyll-theme-primer
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+webmaster_verifications:
+  bing: D806E1018FE1BA11B796E6C584C9F1CB
 exclude:
   - toutiao_wechat_draft.md
   - LICENSE
