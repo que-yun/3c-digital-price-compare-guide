@@ -74,8 +74,9 @@
 ## 延伸阅读
 
 - [2027 买手机、笔记本电脑、显卡怎么查全网最低价？（完整实操与 FAQ）](https://bijia.techamaki.com/guides/3c-digital-price-compare)
-- [买衣服怎么查全网最低价？（服饰跨平台比价指南）](https://bijia.techamaki.com/guides/clothing-price-compare)
 - [3C 数码型号/SKU 编码速查与防坑手册](./digital-model-codes.md)
+- [买衣服怎么查全网最低价？（服饰跨平台比价指南）](https://bijia.techamaki.com/guides/clothing-price-compare)
+- [GitHub 同系列仓库：国内买衣服全网比价指南与品牌货号速查](https://github.com/que-yun/clothing-price-compare-guide)
 
 ---
 
