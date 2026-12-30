@@ -1,0 +1,10 @@
+title: 2027 国内买手机、笔记本电脑、显卡全网比价指南
+description: 买手机、笔记本电脑、显卡与数码产品怎么查全网最低价与历史最低价？对比识货、慢慢买、什么值得买、购物党适用边界，附 10 款热门 3C 公开比价实测与 SKU 避坑速查。
+lang: zh-CN
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - toutiao_wechat_draft.md
+  - LICENSE
